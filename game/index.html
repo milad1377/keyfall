@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KEYFALL — the key-letter word cascade</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">
+      <span class="logo">KEYFALL</span>
+      <span class="tagline">the key-letter word cascade</span>
+    </div>
+    <div class="stats">
+      <div class="stat"><span class="label">ROUND</span><span class="value" id="roundLabel">1 / 3</span></div>
+      <div class="stat"><span class="label">SCORE</span><span class="value" id="scoreLabel">0</span></div>
+      <div class="stat"><span class="label">TIME</span><span class="value" id="timeLabel">1:15</span></div>
+      <div class="stat"><span class="label">STREAK</span><span class="value" id="streakLabel">×1</span></div>
+    </div>
+  </header>
+
+  <section id="keyBanner">
+    <span class="keyHint">KEY LETTER — every word must contain</span>
+    <span class="keyTile" id="keyLetter">A</span>
+    <span class="keyHint">key tiles score double · words of 3+ letters</span>
+  </section>
+
+  <main id="board">
+    <div id="gridWrap">
+      <div id="grid" role="grid" aria-label="Letter grid"></div>
+      <p id="gridHint">Click tiles next to each other to spell a word, or type the letters. Enter spells it.</p>
+    </div>
+
+    <aside id="side">
+      <div id="wordBox">
+        <span class="label">YOUR WORD</span>
+        <span id="currentWord">—</span>
+        <span id="wordPoints"></span>
+      </div>
+      <div id="actions">
+        <button id="spellBtn" class="primary">SPELL IT ⏎</button>
+        <button id="clearBtn">CLEAR</button>
+        <button id="shuffleBtn">SHUFFLE <span id="shuffleLeft">2</span></button>
+      </div>
+      <p id="feedback" role="status">Spell a word with the key letter to score.</p>
+      <div id="foundWrap">
+        <span class="label">WORDS THIS ROUND</span>
+        <ul id="foundList"></ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer id="foot">
+    <button id="helpBtn" class="linklike">How to play</button>
+    <button id="soundBtn" class="linklike">Sound: on</button>
+    <span class="credit">KEYFALL — an original word game built for make.fun</span>
+  </footer>
+
+  <div id="overlay" class="hidden">
+    <div id="panel"></div>
+  </div>
+</div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
